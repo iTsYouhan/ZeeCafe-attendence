@@ -1,0 +1,1 @@
+Yeni özellik: Personel bazlı veri sıfırlama. Kontrol panelindeki “🗑️ Personel Verisini Sıfırla” düğmesinden erişilir. Aynı admin şifresi gerekir.

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manuel Saat Ayarı</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="manual">
+  <div class="app-shell">
+    <main class="card form-card">
+      <a class="back-link" href="dashboard.html">← Geri</a>
+      <h1 class="panel-title">Manuel Saat Ayarı</h1>
+
+      <div class="subtle-label section-label">Personel Seçin</div>
+      <div class="staff-grid compact" id="manualStaffGrid"></div>
+
+      <div class="toggle-group" id="manualTypeGroup">
+        <button class="toggle-btn active" data-type="giris">🟢 Giriş</button>
+        <button class="toggle-btn" data-type="cikis">🔴 Çıkış</button>
+      </div>
+
+      <div class="form-grid">
+        <label>
+          <span class="field-label">Tarih</span>
+          <input id="manualDate" class="text-input" type="date" />
+        </label>
+        <label>
+          <span class="field-label">Saat</span>
+          <input id="manualTime" class="text-input" type="time" />
+        </label>
+      </div>
+
+      <button id="manualSaveButton" class="primary-btn">Kaydet</button>
+      <div id="toast" class="toast"></div>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

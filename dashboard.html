@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontrol Paneli</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="dashboard">
+  <div class="app-shell">
+    <main class="card dashboard-card">
+      <img src="logo.jpeg" alt="Zee Cafe Logo" class="logo small-logo" />
+      
+      <a class="back-link manager-home-link" href="index.html">← Ana Sayfaya Dön</a>
+      <h1 class="welcome-title">Naz Abla hoş geldiniz</h1>
+      <p class="panel-subtitle">Personel kontrol ekranı</p>
+
+      <div class="dashboard-actions">
+        <a class="menu-card-link icon-link" href="manual.html"><span class="link-emoji">⏱️</span><span>Saatleri Manuel Ayarla</span></a>
+        <a class="menu-card-link icon-link" href="report.html"><span class="link-emoji">📊</span><span>Vardiya Raporu</span></a>
+        <a class="menu-card-link icon-link" href="working.html"><span class="link-emoji">🟢</span><span>Şu An Çalışanlar</span></a>
+        <a class="menu-card-link icon-link" href="staff.html"><span class="link-emoji">👥</span><span>Personel Yönetimi</span></a>
+        <a class="menu-card-link icon-link" href="password.html"><span class="link-emoji">🔐</span><span>Şifreyi Değiştir</span></a>
+        <button id="resetAccessButton" class="menu-card-link icon-link danger-link" type="button"><span class="link-emoji">🗑️</span><span>Personel Verisini Sıfırla</span></button>
+      </div>
+
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

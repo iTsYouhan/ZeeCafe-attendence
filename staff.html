@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personel Yönetimi</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="staff-management">
+  <div class="app-shell">
+    <main class="card form-card">
+      <a class="back-link" href="dashboard.html">← Geri</a>
+      <h1 class="panel-title">Personel Yönetimi</h1>
+      <p class="panel-subtitle" id="staffCount">Personel listesi</p>
+      <div id="staffManageList" class="staff-manage-list"></div>
+      <div class="input-group staff-add-box">
+        <label>
+          <span class="field-label">Yeni Personel İsmi</span>
+          <input id="newStaffName" class="text-input" type="text" placeholder="Örn: Ali" />
+        </label>
+      </div>
+      <button id="addStaffButton" class="primary-btn" type="button">➕ Personel Ekle</button>
+      <div id="toast" class="toast"></div>
+    </main>
+  </div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

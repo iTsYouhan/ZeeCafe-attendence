@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zee Cafe Personel Giriş / Çıkış</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="home">
+  <div class="app-shell">
+    <main class="card home-card">
+      <img src="logo.jpeg" alt="Zee Cafe Logo" class="logo" />
+      <div class="istanbul-clock-wrap">
+        <div class="subtle-label">İstanbul Saati</div>
+        <div id="istanbulClock" class="istanbul-clock">--:--:--</div>
+      </div>
+
+      <section class="staff-section">
+        <div class="subtle-label section-label">Personel Seçin</div>
+        <div class="staff-grid" id="staffGrid"></div>
+      </section>
+
+      <section class="action-section">
+        <button id="checkInBtn" class="action-btn action-in">🟢 Giriş</button>
+        <button id="checkOutBtn" class="action-btn action-out">🔴 Çıkış</button>
+      </section>
+    </main>
+  </div>
+
+  <button id="controlButton" class="control-button" aria-label="Kontrol">⚙️ Kontrol</button>
+
+  <div id="toast" class="toast"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

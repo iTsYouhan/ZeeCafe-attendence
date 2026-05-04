@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personel Raporu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="report-detail">
+  <div class="app-shell">
+    <main class="card report-card wide-card">
+      <a class="back-link" href="report.html">← Geri</a>
+      <h1 id="reportTitle" class="panel-title"></h1>
+      <p class="panel-subtitle">Tüm vardiya kayıtları</p>
+
+      <div class="report-summary" id="reportSummary">Toplam: --</div>
+
+      <div id="monthBoxes" class="month-grid"></div>
+      <button id="exportCsvButton" class="excel-btn" type="button" style="display:none">Excel / CSV İndir</button>
+
+      <div class="table-wrap">
+        <table class="report-table report-table-detailed">
+          <thead>
+            <tr>
+              <th>Tarih</th>
+              <th>Giriş</th>
+              <th>Çıkış</th>
+              <th>Çalışma Süresi</th>
+              <th>Durum</th>
+              <th>Sebep</th>
+            </tr>
+          </thead>
+          <tbody id="reportTableBody"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

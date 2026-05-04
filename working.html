@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Şu An Çalışanlar</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="working-now">
+  <div class="app-shell">
+    <main class="card report-card wide-card">
+      <a class="back-link" href="dashboard.html">← Geri</a>
+      <h1 class="panel-title">Şu An Çalışanlar</h1>
+      <p class="panel-subtitle">Açık giriş kaydı olan personeller</p>
+      <div class="table-wrap">
+        <table class="report-table">
+          <thead><tr><th>Personel</th><th>Giriş Saati</th><th>Durum</th></tr></thead>
+          <tbody id="workingNowBody"><tr><td colspan="3" class="empty-cell">Yükleniyor...</td></tr></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+  <div id="toast" class="toast"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

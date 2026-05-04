@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personel Verisini Sıfırla</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-page="reset">
+  <div class="app-shell">
+    <main class="card form-card">
+      <a class="back-link" href="dashboard.html">← Geri</a>
+      <h1 class="panel-title">Personel Verisini Sıfırla</h1>
+      <p class="panel-subtitle">Sadece seçilen personelin tüm kayıtları silinir</p>
+
+      <div class="subtle-label section-label">Personel Seçin</div>
+      <div class="staff-grid compact" id="resetStaffGrid"></div>
+
+      <div class="input-group">
+        <label>
+          <span class="field-label">Şifre</span>
+          <input id="resetPassword" class="text-input" type="password" placeholder="Şifre" />
+        </label>
+      </div>
+
+      <button id="resetButton" class="primary-btn danger-primary" type="button">🗑️ Tüm Verileri Sıfırla</button>
+
+      <div class="shift-delete-section">
+        <div class="subtle-label section-label">Tek Gün Sil</div>
+        <div id="resetEmpty" class="empty-note">Önce personel seçin</div>
+        <div id="resetShiftList" class="shift-delete-list"></div>
+      </div>
+
+      <div id="toast" class="toast"></div>
+    </main>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
